@@ -21,6 +21,25 @@ This wiki contains basic reference info for SVG objects.
         * [[\<polyline>|polyline]]
         * [[\<polygon>|polygon]]
         * [[\<line>|line]]
+    * **Paint Servers**
+        * [[\<gradient>|gradient]]
+        * [[\<pattern>|pattern]]
+* **[Fill Properties](https://www.w3.org/TR/SVG/painting.html#FillProperties)**
+    * `fill`
+    * `fill-rule`
+    * `fill-opacity`
+* **[Stroke Properties](https://www.w3.org/TR/SVG/painting.html#StrokeProperties)**
+    * `stroke`
+    * `stroke-width`
+    * `stroke-linecap`
+    * `stroke-linejoin`
+    * `stroke-miterlimit`
+    * `stroke-dasharray`
+    * `stroke-dashoffset`
+    * `stroke-opacity`
+* **Controlling Visibility**
+    * `visibility` = For graphical elements (i.e. elementwise)
+    * `display` = For container elements (i.e. groupwise)
 
 ## Python SVG libraries
 * [CairoSVG](http://cairosvg.org/documentation/)

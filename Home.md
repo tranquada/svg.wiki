@@ -22,7 +22,9 @@ This wiki contains basic reference info for SVG objects.
         * [[\<polygon>|polygon]]
         * [[\<line>|line]]
     * **Paint Servers**
-        * [[\<gradient>|gradient]]
+        * [[\<linearGradient>|linear gradient]]
+        * [[\<radialGradient>|radial gradient]]
+        * [[\<stop>|stop]] = gradient sub-element used to define colors within the gradient
         * [[\<pattern>|pattern]]
 * **[Fill Properties](https://www.w3.org/TR/SVG/painting.html#FillProperties)**
     * `fill`
@@ -37,6 +39,11 @@ This wiki contains basic reference info for SVG objects.
     * `stroke-dasharray`
     * `stroke-dashoffset`
     * `stroke-opacity`
+* **Render Properties**
+    * `color-rendering`
+    * `shape-rendering`
+    * `text-rendering`
+    * `image-rendering`
 * **Controlling Visibility**
     * `visibility` = For graphical elements (i.e. elementwise)
     * `display` = For container elements (i.e. groupwise)

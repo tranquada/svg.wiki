@@ -13,6 +13,7 @@ This wiki contains basic reference info for SVG objects.
     * [[\<use>|use]]
     * [[\<image>|image]]
 * **Painting Elements**
+    * [[\<paint>|paint]]
     * [[\<path>|path]]
     * [[\<text>|text]]
     * [[\<marker>|marker]]

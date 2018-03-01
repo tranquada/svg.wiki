@@ -1,0 +1,1 @@
+Element used to define graphical template objects which can then be instantiated by a `use` element. 

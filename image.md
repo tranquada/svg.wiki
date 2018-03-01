@@ -1,0 +1,1 @@
+Indicate the contents of a complete file to be rendered into a given rectangle within the current user coordinate system. Images supported are, at a minimum, PNG, JPEG, or SVG (MIME type of "image/svg+xml".

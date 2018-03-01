@@ -4,6 +4,7 @@ This wiki contains basic reference info for SVG objects.
 
 ## SVG Elements
 * [[\<svg>|svg]]
+* [[\<g>|g]]
 * [[\<path>|path]]
 
 ## Python SVG libraries

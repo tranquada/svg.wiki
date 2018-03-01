@@ -1,0 +1,11 @@
+This wiki contains basic reference info for SVG objects.
+
+[W3C SVG 1.1 specification](https://www.w3.org/TR/SVG/Overview.html)
+
+## SVG Elements
+* [[\<svg>|svg]]
+* [[\<path>|path]]
+
+
+## Python SVG libraries
+* [CairoSVG](http://cairosvg.org/documentation/)

@@ -9,6 +9,8 @@ This wiki contains basic reference info for SVG objects.
     * [[\<desc>|desc]]
     * [[\<g>|g]]
     * [[\<defs>|defs]]
+    * [[\<symbol>|symbol]]
+    * [[\<use>|use]]
 * **Painting Elements**
     * [[\<path>|path]]
 

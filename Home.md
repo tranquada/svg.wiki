@@ -14,6 +14,12 @@ This wiki contains basic reference info for SVG objects.
     * [[\<image>|image]]
 * **Painting Elements**
     * [[\<path>|path]]
+    * [[\<text>|text]]
+    * [[\<marker>|marker]]
+    * **Shapes**
+        * [[\<polyline>|polyline]]
+        * [[\<polygon>|polygon]]
+        * [[\<line>|line]]
 
 ## Python SVG libraries
 * [CairoSVG](http://cairosvg.org/documentation/)

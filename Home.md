@@ -4,8 +4,13 @@ This wiki contains basic reference info for SVG objects.
 
 ## SVG Elements
 * [[\<svg>|svg]]
-* [[\<g>|g]]
-* [[\<path>|path]]
+* **Structure**
+    * [[\<title>|title]]
+    * [[\<desc>|desc]]
+    * [[\<g>|g]]
+    * [[\<defs>|defs]]
+* **Painting Elements**
+    * [[\<path>|path]]
 
 ## Python SVG libraries
 * [CairoSVG](http://cairosvg.org/documentation/)

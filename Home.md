@@ -26,7 +26,7 @@ This wiki contains basic reference info for SVG objects.
         * [[\<radialGradient>|radial gradient]]
         * [[\<stop>|stop]] = gradient sub-element used to define colors within the gradient
         * [[\<pattern>|pattern]]
-* **[Styling Properties](https://www.w3.org/TR/SVG/propidx.html)
+* **[Styling Properties](https://www.w3.org/TR/SVG/propidx.html)**
 * **[Fill Properties](https://www.w3.org/TR/SVG/painting.html#FillProperties)**
     * `fill`
     * `fill-rule`
